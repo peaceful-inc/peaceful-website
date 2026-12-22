@@ -1,6 +1,6 @@
 # MJ 2026-10-28: 新規患者情報送信・鍵/権限/ログイン/WAF・本番配備・AIを縛る決まり。
-# 場所に関係なく両確認役も判定。新画面はissue 18の写真とMJ確認を待つ。
-# この方針導入PRはMJが1回承認。GitHubの規則は変更しない。
+# 場所に関係なく両確認役も判定。新画面は、見本と違う所がある時だけ、issue 18の写真とMJ確認を待つ（2026-10-31）。
+# GitHubの規則は変更しない。
 
 *secret* @masanarijinnouchi-lgtm
 *Secret* @masanarijinnouchi-lgtm
