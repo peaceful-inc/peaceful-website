@@ -32,14 +32,14 @@ export default function ProductPage({ lang }: { lang: Lang }) {
                 A wearable AI agent system for nurses
               </p>
               <p className="lead-p">
-                NURVISは、<wbr />ウェアラブル<wbr />デバイスによる<wbr />看護師向け<wbr />AIエージェント<wbr />システムです。<wbr />たとえば、<wbr />看護手順の確認や、<wbr />会議の議事録づくりを<wbr />任せられます。<wbr />その日の段取りを<wbr />組む機能は、<wbr />開発中です。<wbr />くわしくは、<wbr />下の動画で<wbr />ご覧ください。
+                NURVISは、<wbr />ウェアラブル<wbr />デバイスによる<wbr />看護師向け<wbr />AIエージェント<wbr />システムです。<wbr />たとえば、<wbr />会議の議事録づくりを<wbr />任せられます。<wbr />看護手順の確認と、<wbr />その日の段取りを<wbr />組む機能は、<wbr />開発中です。<wbr />くわしくは、<wbr />下の動画で<wbr />ご覧ください。
               </p>
             </>
           ) : (
             <>
               <p className="sub">A wearable AI agent system for nurses</p>
               <p className="lead-p">
-                NURVIS is a wearable AI agent system for nurses. For example, you can leave it to check nursing procedures or to prepare meeting minutes. A feature that plans the day&apos;s work is in development. See the video below for details.
+                NURVIS is a wearable AI agent system for nurses. For example, you can leave it to prepare meeting minutes. Features that check nursing procedures and plan the day&apos;s work are in development. See the video below for details.
               </p>
             </>
           )}
