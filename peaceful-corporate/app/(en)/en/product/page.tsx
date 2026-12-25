@@ -9,7 +9,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/product",
   title: "NURVIS | AI Agent for Nurses | peaceful",
   description:
-    "NURVIS is a wearable AI agent system for nurses. You can leave it to check nursing procedures or to prepare meeting minutes. A feature that plans the day's work is in development.",
+    "NURVIS is a wearable AI agent system for nurses. You can leave it to prepare meeting minutes. Features that check nursing procedures and plan the day's work are in development.",
 })
 
 export default function ProductPageEn() {
