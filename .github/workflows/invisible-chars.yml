@@ -1,0 +1,26 @@
+# 見えない文字が続けて並ぶファイルがあれば失敗する検査（2026-12-31、MJ の決定）。
+# 悪い命令を見えない文字に置き換えてコードに隠す攻撃（GlassWorm）を、マージの前に見つける。
+# 秘密の値は使わない（権限は読むだけ）。
+name: invisible-chars
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  invisible-chars:
+    name: invisible-chars
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - name: 見えない文字が続けて並ぶファイルがないか（2026-12-31、MJ の決定）
+        run: |
+          python3 -I .github/checks/invisible_chars.py --self-test
+          python3 -I .github/checks/invisible_chars.py
