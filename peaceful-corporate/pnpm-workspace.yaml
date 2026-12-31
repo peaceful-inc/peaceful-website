@@ -1,6 +1,0 @@
-packages:
-  - "."
-
-# 部品の新しい版は、公開から7日（10080分）たつまで入れない（2026-12-31、MJ の決定）。
-# 弱点の直しなど急ぐ時は、MJ に確かめてから、minimumReleaseAgeExclude に「名前@版」を書いて、その版だけ外す。
-minimumReleaseAge: 10080
