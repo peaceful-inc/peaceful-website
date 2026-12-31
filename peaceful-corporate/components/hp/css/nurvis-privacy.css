@@ -1,0 +1,9 @@
+/* NURVIS プライバシーポリシー（/nurvis/privacy）だけの分。土台は security-policy.css。
+   情報セキュリティ基本方針より文が長いので、右の列の中の段落と小見出しの間を足す */
+.nurvis-privacy .ttl{font-size:clamp(26px,4.445vw,64px)}
+.nurvis-privacy .pi-b{display:flex;flex-direction:column;gap:clamp(14px,1.25vw,18px);max-width:40em;font-size:17px;min-width:0;overflow-wrap:anywhere}
+.nurvis-privacy .sub-i{display:flex;flex-direction:column;gap:10px}
+.nurvis-privacy .sub-i + .sub-i{margin-top:clamp(18px,1.667vw,24px)}
+.nurvis-privacy .sub-i h3{margin:0;font-weight:600;font-size:18px;line-height:1.8;letter-spacing:.04em}
+.nurvis-privacy .pi-b .dot{padding-left:1em;text-indent:-1em}
+@media (max-width:600px){.nurvis-privacy .ttl{font-size:clamp(24px,7.7vw,34px)}}
