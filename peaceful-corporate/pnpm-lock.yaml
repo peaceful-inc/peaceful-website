@@ -5,7 +5,7 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  next>postcss: ^8.5.23
+  postcss@<8.5.23: 8.5.28
 
 importers:
 
@@ -178,7 +178,7 @@ importers:
         specifier: ^19
         version: 19.3.0(@types/react@19.3.0)
       postcss:
-        specifier: ^8.5
+        specifier: 8.5.28
         version: 8.5.28
       tailwindcss:
         specifier: ^4.1.9
@@ -1286,7 +1286,7 @@ packages:
     engines: {node: ^10 || ^12 || >=14}
     hasBin: true
     peerDependencies:
-      postcss: ^8.1.0
+      postcss: 8.5.28
 
   baseline-browser-mapping@2.11.27:
     resolution: {integrity: sha512-ElY12DaROGuan+lMmZ8Cvo/ZUbXPe7Enc/9VU/b1T3Kp4dwytRcNdR8DoSJN5SNJT/CuvcCA0DHDVmMOCePdRQ==}
