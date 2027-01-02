@@ -1,6 +1,7 @@
 "use client"
 
 import Image from "next/image"
+import Link from "next/link"
 import { useLanguage } from "@/components/language-context"
 import { Globe, Linkedin, Facebook, Mail } from "lucide-react"
 
@@ -33,7 +34,7 @@ export default function MjProfile() {
 
       {/* Logo */}
       <div className="mb-10 mt-8">
-        <a href="/" className="transition-opacity hover:opacity-80 block">
+        <Link href="/" className="transition-opacity hover:opacity-80 block">
           <Image
             src="/logo.png"
             alt="peaceful inc."
@@ -42,7 +43,7 @@ export default function MjProfile() {
             className="h-10 w-auto object-contain invert"
             priority
           />
-        </a>
+        </Link>
       </div>
 
       {/* Profile Image */}

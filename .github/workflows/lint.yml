@@ -1,0 +1,27 @@
+name: lint
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: peaceful-corporate
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - name: pnpm を用意する
+        run: corepack enable && corepack prepare pnpm@10.28.0 --activate
+      - name: 部品を入れる（導入のスクリプトは動かさない）
+        run: pnpm install --frozen-lockfile --ignore-scripts
+      - name: lint
+        run: pnpm lint

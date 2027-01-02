@@ -1,0 +1,4 @@
+# 部品の上書き。Next.js が固定している古い postcss（8.4.31）を、弱点の直った版に上げる。
+# 前は package.json の "pnpm" に書いていたが、pnpm 11 はそこを読まないので、ここへ移した。
+overrides:
+  'postcss@<8.5.23': 8.5.28

@@ -34,7 +34,7 @@ export default function VisionContent() {
             </>
           ) : (
             <>
-              Connecting Japan's
+              Connecting Japan&apos;s
               <br />
               World-Class Healthcare
               <br />
